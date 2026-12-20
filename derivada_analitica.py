@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Fri Feb  4 15:05:24 2022
-
-@author: danie
-"""
-
 import numpy as np
 from matplotlib import pyplot as plt
 
