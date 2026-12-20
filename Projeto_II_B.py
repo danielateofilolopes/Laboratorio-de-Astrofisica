@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Wed Feb 16 15:59:40 2022
-
-@author: danie
-"""
-
 import numpy as np
 from matplotlib import pyplot as plt
 from scipy.interpolate import UnivariateSpline
