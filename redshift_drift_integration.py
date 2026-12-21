@@ -96,5 +96,3 @@ plt.plot(z_array_2,zdrift, '-', label='GBH h=0.65; Om_in=0.25; r=1100')
 plt.ylabel('dz/dt0')
 plt.xlabel('z')
 plt.legend()
-
-
